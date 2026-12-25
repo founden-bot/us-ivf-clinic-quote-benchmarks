@@ -59,3 +59,22 @@ Even with Progyny Smart Cycles, Carrot Wallet, Maven Wallet, Kindbody, or a stat
 ## License
 
 Data and documentation are released under **CC BY 4.0** (attribution to IVFcost.co). Informational only; not medical, legal, or financial advice.
+
+## Q1 2027 Cross-Border IVF All-In Cost Benchmarks (US, UK, Australia vs 13 Hubs)
+
+Verified clinic price sheets read December 24, 2026 across 98 international clinics (ECB reference exchange rates December 23-24, 2026), comparing own-egg IVF + stimulation medications + PGT-A + 2 trips (retrieval + FET) for 2 travelers (11 hotel nights) beside domestic US ($24,000), UK (£8,500), and Australian (A$14,500) baselines:
+
+| Destination | Clinics posting | Posted clinic cycle (USD) | Est. all-in from US (USD) | Est. all-in from UK (GBP) | Est. all-in from AU (AUD) |
+|---|---:|---|---|---|---|
+| [Czech Republic](https://ivfcost.co/ivf-abroad/czech-republic?utm_source=github&utm_medium=repo&utm_campaign=q1-2027-abroad-ai) | 10 | $1,740-$3,470 | $10,135-$13,425 | £5,970-£8,540 | A$20,160-A$25,200 |
+| [Greece](https://ivfcost.co/ivf-abroad/greece?utm_source=github&utm_medium=repo&utm_campaign=q1-2027-abroad-ai) | 4 | $3,740-$4,120 | $13,500-$15,110 | £8,600-£9,870 | A$24,710-A$27,180 |
+| [Mexico](https://ivfcost.co/ivf-abroad/mexico?utm_source=github&utm_medium=repo&utm_campaign=q1-2027-abroad-ai) | 13 | $3,390-$9,100 | $11,100-$25,840 | £9,910-£21,460 | A$26,560-A$49,180 |
+| [Northern Cyprus](https://ivfcost.co/ivf-abroad/northern-cyprus?utm_source=github&utm_medium=repo&utm_campaign=q1-2027-abroad-ai) | 3 | $5,870-$6,940 (incl. PGD) | $15,665-$16,945 | £10,180-£11,180 | A$27,820-A$29,780 |
+| [Portugal](https://ivfcost.co/ivf-abroad/portugal?utm_source=github&utm_medium=repo&utm_campaign=q1-2027-abroad-ai) | 10 | $6,830-$9,450 (incl. PGT) | $15,685-$19,375 | £10,560-£13,450 | A$29,030-A$34,690 |
+| [Spain](https://ivfcost.co/ivf-abroad/spain?utm_source=github&utm_medium=repo&utm_campaign=q1-2027-abroad-ai) | 8 | $7,700-$9,910 (incl. PGT-A) | $17,155-$20,865 | £11,660-£14,570 | A$30,900-A$36,590 |
+| [Turkey](https://ivfcost.co/ivf-abroad/turkey?utm_source=github&utm_medium=repo&utm_campaign=q1-2027-abroad-ai) | 3 | $3,420-$4,800 | $12,950-$17,000 | £8,140-£11,310 | A$23,250-A$29,460 |
+
+- Full 13-country CSV: [data/cross-border-ivf-2027-summary.csv](data/cross-border-ivf-2027-summary.csv)
+- CC BY 4.0 comparison chart: [charts/ivf-abroad-all-in-cost-2027.png](charts/ivf-abroad-all-in-cost-2027.png)
+- Interactive USD/GBP/AUD calculator: [IVF Abroad All-In Cost & Travel Calculator](https://ivfcost.co/tools/ivf-abroad-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=q1-2027-abroad-ai)
+- Remote MCP tool: `ivf_abroad_all_in_comparison` at `https://ivfcost.co/api/mcp`
