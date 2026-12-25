@@ -31,10 +31,23 @@ Maintained by [IVFcost.co](https://ivfcost.co/?utm_source=github&utm_medium=repo
 - **65%** of covered US workers are in self-funded employer plans governed by federal ERISA (exempt from state IVF mandates), so ask HR whether your plan is fully insured or self-funded before citing a state mandate.
 - **Federal statutory deadlines:** 180 days to file an internal appeal (29 CFR 2560.503-1), 72 hours for urgent/expedited appeals, and 4 months after a final internal denial to request binding external review ($0 to $25 fee cap under 45 CFR 147.136). Demand your full claim file and clinical policy bulletin free on day one.
 
+
+## January 2027 IVF Coverage Gaps (Employer Plans, State Mandates & 2027 HSA/FSA)
+
+Even with Progyny Smart Cycles, Carrot Wallet, Maven Wallet, Kindbody, or a state IVF mandate, patients starting treatment after January 1, 2027 face predictable out-of-pocket gaps:
+
+- **71%** of covered US workers (**85%** at large firms) are in self-funded ERISA plans exempt from state IVF mandates (KFF 2026 Employer Health Benefits Survey).
+- **2027 IRS limits:** Health FSA rises to **$3,500** (available Jan 1; $700 max carryover, Rev. Proc. 2026-35); HSA rises to **$4,500** self-only / **$9,000** family, with HDHP minimum deductibles resetting to **$1,750 / $3,500** and OOP max **$8,700 / $17,400** (Rev. Proc. 2026-24).
+- **Commonly uncovered line items:** stimulation medications ($3,000 to $7,000/cycle; ~8% of Progyny plans omit Progyny Rx; Maven excludes self-pay Menopur/Endometrin/Novarel since Oct 2026), PGT-A genetic testing ($3,000 to $6,000/cycle; excluded by most state mandates outside Illinois), retrieval anesthesia ($300 to $500/cycle), and ongoing Year-2+ embryo storage ($500 to $1,500/year across posted US clinic fees).
+- **Dataset & chart:** `data/january-2027-ivf-coverage-gaps.csv` and `charts/january-2027-ivf-coverage-gaps.png` (CC BY 4.0).
+- **Interactive estimator:** [January 2027 IVF Coverage-Gap & Out-of-Pocket Estimator](https://ivfcost.co/tools/2027-ivf-coverage-gap-estimator?utm_source=github&utm_medium=repo&utm_campaign=ai-citation-dec26)
+
 ## Files in This Repository
 
 - `data/us-ivf-clinic-quote-inclusions-2026.csv` (139 clinics, itemized 13-part status + posted USD price + clinic source URL)
 - `data/ivf-quote-inclusions-summary-2026.csv` (national counts across all 13 components)
+- `data/january-2027-ivf-coverage-gaps.csv` (2027 IRS FSA/HSA/HDHP limits, KFF 2026 ERISA rates, and uncovered IVF lines)
+- `charts/january-2027-ivf-coverage-gaps.png` (1000x1500 CC BY 4.0 visual reference card)
 
 ## Free Interactive Tools and Worksheets on IVFcost.co
 
