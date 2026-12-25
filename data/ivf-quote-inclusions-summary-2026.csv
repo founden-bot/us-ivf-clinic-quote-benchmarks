@@ -1,0 +1,14 @@
+part_key,part_label,included_count,billed_extra_count,not_stated_count,clinics_read,checked_on
+pretesting,Consultation and pre-cycle testing,0,41,98,139,2026-12-13
+medications,Fertility medications,3,99,37,139,2026-12-13
+monitoring,Monitoring (ultrasounds and blood work),55,11,73,139,2026-12-13
+retrieval,Egg retrieval,67,0,72,139,2026-12-13
+anesthesia,Anesthesia for the retrieval,39,37,63,139,2026-12-13
+lab,Fertilization and embryo culture,61,0,78,139,2026-12-13
+icsi,ICSI (sperm injection),26,27,86,139,2026-12-13
+assistedHatching,Assisted hatching,19,9,111,139,2026-12-13
+freshTransfer,An embryo transfer in the cycle,52,8,79,139,2026-12-13
+embryoFreezing,Embryo freezing,42,20,77,139,2026-12-13
+storage,Embryo storage,35,31,73,139,2026-12-13
+pgt,Embryo genetic testing (PGT),2,94,43,139,2026-12-13
+fet,A later frozen embryo transfer,8,80,51,139,2026-12-13
