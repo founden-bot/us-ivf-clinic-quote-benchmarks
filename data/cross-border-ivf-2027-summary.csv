@@ -1,0 +1,14 @@
+country_slug,country_name,clinics_posting,checked_on,clinic_usd_low,clinic_usd_high,meds_usd_low,meds_usd_high,pgt_addon_usd_low,pgt_addon_usd_high,fet_usd_low,fet_usd_high,us_2trip_travel_usd,us_all_in_usd_low,us_all_in_usd_high,uk_all_in_gbp_low,uk_all_in_gbp_high,au_all_in_aud_low,au_all_in_aud_high,page_url
+canada,"Canada",21,2026-12-24,8100,12180,2090,7650,0,0,1530,2750,5595,17315,28175,14510,23020,34060,50720,https://ivfcost.co/ivf-abroad/canada
+colombia,"Colombia",4,2026-12-24,7090,7720,1500,3000,2000,3500,1500,2200,4575,16665,20995,14370,17770,33680,40320,https://ivfcost.co/ivf-abroad/colombia
+czech-republic,"Czech Republic",10,2026-12-24,1740,3470,640,640,1140,1920,280,1060,6335,10135,13425,5970,8540,20160,25200,https://ivfcost.co/ivf-abroad/czech-republic
+denmark,"Denmark",4,2026-12-24,3710,4300,1100,1900,2000,3200,1360,1500,7565,15735,18465,10420,12560,29180,33370,https://ivfcost.co/ivf-abroad/denmark
+georgia,"Georgia",3,2026-12-24,6000,6400,900,1600,1290,1290,1200,1800,6800,16190,17890,10520,11860,28530,31140,https://ivfcost.co/ivf-abroad/georgia
+greece,"Greece",4,2026-12-24,3740,4120,900,1600,1070,1070,1070,1600,6720,13500,15110,8600,9870,24710,27180,https://ivfcost.co/ivf-abroad/greece
+latvia,"Latvia",4,2026-12-24,1610,2650,800,1500,1470,1560,1440,1440,6240,11560,13390,6960,8390,22340,25150,https://ivfcost.co/ivf-abroad/latvia
+mexico,"Mexico",13,2026-12-24,3390,9100,0,4490,1300,5000,1650,2490,4760,11100,25840,10050,21600,24580,47200,https://ivfcost.co/ivf-abroad/mexico
+northern-cyprus,"Northern Cyprus",3,2026-12-24,5870,6940,430,640,0,0,2670,2670,6695,15665,16945,10170,11180,28030,29990,https://ivfcost.co/ivf-abroad/northern-cyprus
+poland,"Poland",3,2026-12-24,1160,2310,700,1400,1400,2400,600,650,6095,9955,12855,5760,8040,19880,24330,https://ivfcost.co/ivf-abroad/poland
+portugal,"Portugal",10,2026-12-24,6830,9450,1000,1800,0,0,1490,1760,6365,15685,19375,10570,13460,29470,35130,https://ivfcost.co/ivf-abroad/portugal
+spain,"Spain",8,2026-12-24,7700,9910,1100,1900,0,0,1500,2200,6855,17155,20865,11660,14560,31240,36930,https://ivfcost.co/ivf-abroad/spain
+turkey,"Turkey",3,2026-12-24,3420,4800,750,1710,1110,2220,1200,1800,6470,12950,17000,8140,11310,23370,29590,https://ivfcost.co/ivf-abroad/turkey
