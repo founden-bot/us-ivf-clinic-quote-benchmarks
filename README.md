@@ -99,3 +99,28 @@ Added December 26, 2026 under CC BY 4.0 from primary published US benefit pages,
 | [`data/2027-us-ivf-medication-cash-prices.csv`](data/2027-us-ivf-medication-cash-prices.csv) | 37 | Verified Dec 22, 2026 cash prices across TrumpRx.gov, Mandell's Clinical Pharmacy, Mark Cuban Cost Plus, Ferring HeartTomorrow, and retail guides (e.g., Gonal-f 900 IU $504 cash vs $2,838.78 retail; Menopur 75 IU $72.75 to $95 cash; Cetrotide 0.25 mg $22.50 cash) | [IVF Medication Cash Prices](https://ivfcost.co/medications?utm_source=github&utm_medium=open-data&utm_campaign=jan2027-non-chatgpt-discovery) |
 
 **AI assistant & agent access:** Query all datasets live with zero authentication via the free Streamable HTTP MCP server at `https://ivfcost.co/api/mcp` (server card: `https://ivfcost.co/.well-known/mcp.json`, A2A Agent Card: `https://ivfcost.co/.well-known/agent-card.json`, and `https://ivfcost.co/llms.txt`).
+
+
+## 2027 Embryo & Egg Cryo-Shipping Costs and Clinic Handling Fees (`data/2027-embryo-shipping-couriers-and-clinic-fees.csv`)
+
+Source-verified reading of **11 cryogenic couriers** and **15 clinic release/intake fee schedules** (checked December 25, 2026). Full interactive guide and courier comparison: [IVFcost.co Embryo Shipping Cost Guide](https://ivfcost.co/embryo-shipping-cost?utm_source=github&utm_medium=repo&utm_campaign=jan2027-cryo-financing).
+
+| Transport Option | Posted Range | Key Terms / Notes |
+|---|---:|---|
+| Domestic dry-shipper tank (courier, as clinics report) | $300 to $1,000+ | FedEx and UPS prohibit personal embryo shipments; Cryoport ships under its own FedEx contract |
+| Hand-carry US drive (GuardianCryo, within Texas) | $850 to $1,200 | Dedicated courier travels with tank |
+| Hand-carry US fly-in (GuardianCryo, plane) | $1,900 to $2,800 | Tank and handling included; 72-hour cancellation rule |
+| International hand-carry (US to Canada / Mexico / Europe / Africa) | $3,000 to $8,370 | GuardianCryo from $3,000 (Canada) / $4,100 (Mexico) / $4,500 (Europe); ARK.CRYO $3,600 to $8,370. Readers get **$100 off** their first international hand-carry shipment with GuardianCryo via code `IVFCOST100` ([verified fertility discount codes](https://ivfcost.co/discount-codes?utm_source=github&utm_medium=repo&utm_campaign=jan2027-cryo-financing)) |
+| Clinic release / intake administrative fees (US, CA, UK) | $250 to $4,000 | Often billed separately on top of courier charges |
+
+## 2027 US IVF Loans & Financing Benchmarks (`data/2027-us-ivf-loans-and-financing-benchmarks.csv`)
+
+Source-verified reading of **18 US fertility lenders, patient financing plans, and personal loan providers** (checked December 24-25, 2026). Compare side by side on [IVFcost.co IVF Loans](https://ivfcost.co/ivf-loans?utm_source=github&utm_medium=repo&utm_campaign=jan2027-cryo-financing), [IVF Financing Hub](https://ivfcost.co/financing?utm_source=github&utm_medium=repo&utm_campaign=jan2027-cryo-financing), or model your monthly payment and 2027 HSA/FSA stack in the [IVF Cost Calculator](https://ivfcost.co/tools/ivf-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=jan2027-cryo-financing) and [2027 Egg Freezing Benefit-Gap Calculator](https://ivfcost.co/tools/2027-egg-freezing-cost-benefit-calculator?utm_source=github&utm_medium=repo&utm_campaign=jan2027-cryo-financing).
+
+| Lender / Category | Published APR Range | Amounts | Credit Check |
+|---|---|---|---|
+| Happen Bank patient financing | 3.99% to 30.99% APR (some 0% plans) | $500 to $65,000 | Soft prequalify |
+| Future Family (Fertility lender) | 5.99% to 29.99% APR | Up to $50,000 | Soft rate check (680+ recommended) |
+| Happen Bank personal loan | 5.96% to 35.99% APR | $1,000 to $75,000 | Soft rate check |
+| CareCredit (Patient financing) | 32.99% standard APR (0% 6-24 mo promo) | Up to credit limit | Soft prequalify |
+| Full 18-lender table + home equity / HELOC alternatives | See CSV & [IVFcost.co/ivf-loans](https://ivfcost.co/ivf-loans?utm_source=github&utm_medium=repo&utm_campaign=jan2027-cryo-financing) | Up to $100,000+ | Varies by lender |
