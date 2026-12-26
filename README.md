@@ -124,3 +124,14 @@ Source-verified reading of **18 US fertility lenders, patient financing plans, a
 | Happen Bank personal loan | 5.96% to 35.99% APR | $1,000 to $75,000 | Soft rate check |
 | CareCredit (Patient financing) | 32.99% standard APR (0% 6-24 mo promo) | Up to credit limit | Soft prequalify |
 | Full 18-lender table + home equity / HELOC alternatives | See CSV & [IVFcost.co/ivf-loans](https://ivfcost.co/ivf-loans?utm_source=github&utm_medium=repo&utm_campaign=jan2027-cryo-financing) | Up to $100,000+ | Varies by lender |
+
+
+## Permanent Archives, Open-Data Mirrors & Zero-Auth MCP Server (December 2026)
+
+- **Zenodo (CERN Permanent DOI - Cryo-Shipping & IVF Financing):** [10.5281/zenodo.25649547](https://zenodo.org/records/25649547)
+- **Zenodo (CERN Permanent DOI - 139 Clinic Quotes & Appeals):** [10.5281/zenodo.25635349](https://zenodo.org/records/25635349)
+- **DANS Data Station Life Sciences:** [doi:10.17026/LS/I5UJ1B](https://lifesciences.datastations.nl/dataset.xhtml?persistentId=doi:10.17026/LS/I5UJ1B)
+- **Kaggle (5 Verified 2027 CSVs):** [ivfcostco/us-2027-fertility-benefits-egg-freezing-meds](https://www.kaggle.com/datasets/ivfcostco/us-2027-fertility-benefits-egg-freezing-meds)
+- **Synapse.org:** `syn78538744` (`syn79210769` cryo-shipping, `syn79210770` IVF loans, `syn79210069` employer benefits, `syn79210070` egg freezing, `syn79210071` medications)
+- **OpenML.org:** [48616](https://www.openml.org/d/48616) (Cryo-Shipping), [48617](https://www.openml.org/d/48617) (IVF Loans), [48618](https://www.openml.org/d/48618) (Egg Freezing), [48619](https://www.openml.org/d/48619) (Employer Benefits), [48620](https://www.openml.org/d/48620) (IVF Meds)
+- **Official MCP Registry (`v1.2.0`, zero-auth Streamable HTTP):** `co.ivfcost/ivf-cost-data` -> `https://ivfcost.co/api/mcp` ([MCP docs](https://ivfcost.co/mcp-server) | [A2A Agent Card](https://ivfcost.co/.well-known/agent-card.json))
