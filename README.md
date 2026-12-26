@@ -78,3 +78,12 @@ Verified clinic price sheets read December 24, 2026 across 98 international clin
 - CC BY 4.0 comparison chart: [charts/ivf-abroad-all-in-cost-2027.png](charts/ivf-abroad-all-in-cost-2027.png)
 - Interactive USD/GBP/AUD calculator: [IVF Abroad All-In Cost & Travel Calculator](https://ivfcost.co/tools/ivf-abroad-cost-calculator?utm_source=github&utm_medium=repo&utm_campaign=q1-2027-abroad-ai)
 - Remote MCP tool: `ivf_abroad_all_in_comparison` at `https://ivfcost.co/api/mcp`
+
+## 2027 State IVF Mandates, HSA/FSA Tax Savings & Reimbursement
+
+Statute-verified 2027 US IVF state insurance mandates (14 states + DC; 71% ERISA self-funded worker exemption per KFF 2026) and IRS Rev. Proc. 2026-24/35 pre-tax limits ($3,500 Health FSA available January 1; $4,500 self / $9,000 family HSA; 24% federal + 7.65% payroll FICA savings = up to $1,108 FSA / $2,849 family HSA).
+
+- **Dataset (CSV, 51 jurisdictions):** `data/2027-state-mandates-hsa-financing.csv`
+- **Live Open JSON API (CC BY 4.0):** https://ivfcost.co/api/open-data/2027-mandates-hsa-financing
+- **Interactive 2027 IVF Coverage-Gap, HSA/FSA Tax-Savings & Reimbursement Calculator:** https://ivfcost.co/tools/2027-ivf-coverage-gap-estimator?utm_source=github&utm_medium=open-data&utm_campaign=jan2027-hsa-tool-test
+- **Visual Cost-Comparison Answer Packs (CC BY 4.0):** `charts/2027-ivf-hsa-fsa-reimbursement-savings.png` and `charts/2027-state-mandate-hsa-financing-stack.png` (full gallery: https://ivfcost.co/infographics?utm_source=github&utm_medium=visual-answer-pack&utm_campaign=jan2027-visual-pack-test#costs)
