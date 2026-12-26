@@ -1,0 +1,38 @@
+drug_key,source_id,product,price_usd,price_text,units,conditions,checked_on,source_url
+follitropin,trumprx,"Gonal-f Redi-ject pen, 300 IU",168,TrumpRx Price $168.00,4,Cash only; the TrumpRx coupon works at Freedom Fertility and Village Fertility. List price shown: $966.04.,2026-12-22,https://trumprx.gov/p/gonal-f
+follitropin,trumprx,"Gonal-f Redi-ject pen, 900 IU",504,TrumpRx Price $504.00,12,"Cash only. List price shown: $2,898.12. The 450 IU pen and 450 IU multi-dose vial are $252, the same per IU.",2026-12-22,https://trumprx.gov/p/gonal-f
+cetrorelix,trumprx,Cetrotide 0.25 mg (prefilled syringe and vial),22.5,TrumpRx Price $22.50,1,Cash only. List price shown: $316.12.,2026-12-22,https://trumprx.gov/p/cetrotide
+choriogonadotropin,trumprx,Ovidrel 250 mcg prefilled syringe,84,TrumpRx Price $84.00,1,Cash only. List price shown: $251.84.,2026-12-22,https://trumprx.gov/p/ovidrel
+menotropins,ferring-hearttomorrow,Menopur 75 IU vial,72.75,MENOPUR for $72.75/vial,1,"Elective egg freezing cycles only (not IVF or embryo cycles), paid in cash; first fill at least 20 vials; offer ends December 31, 2026.",2026-12-22,
+follitropin,mandells,Gonal-F 900 IU pen,504,$ 504,12,"Estimate; service fee added at checkout. 300 IU pen $168, 450 IU pen or vial $252.",2026-12-22,
+menotropins,mandells,Menopur 75 IU vial,95,$ 95,1,Estimate; service fee added at checkout.,2026-12-22,
+ganirelix,mandells,Ganirelix 250 mcg prefilled syringe,49.9,$ 49.90,1,Estimate; service fee added at checkout.,2026-12-22,
+cetrorelix,mandells,Cetrotide 0.25 mg kit,22.5,$ 22.50,1,Estimate; service fee added at checkout.,2026-12-22,
+choriogonadotropin,mandells,Ovidrel 250 mcg prefilled syringe,84,$ 84,1,Estimate; service fee added at checkout.,2026-12-22,
+chorionic-gonadotropin,mandells,"Chorionic gonadotropin (hCG) 10,000 unit vial",149.9,$ 149.90,1,Estimate; service fee added at checkout.,2026-12-22,
+chorionic-gonadotropin,mandells,"Novarel 5,000 unit vial",109,$ 109,0.5,Estimate; service fee added at checkout.,2026-12-22,
+ganirelix,costplus,Ganirelix acetate 250 mcg/0.5 mL prefilled syringe (generic),45.25,Your Drug Price With Us: $45.25,1,Shipping $5.25.,2026-12-22,https://www.costplusdrugs.com/medications/ganirelix-acetate-250mcg_0_5ml-solution-prefilled-syringe-0_5/
+cetrorelix,costplus,Cetrorelix acetate 0.25 mg kit (generic),59.88,Your Drug Price With Us: $59.88,1,Next-day refrigerated shipping $55.,2026-12-22,https://www.costplusdrugs.com/medications/cetrorelix-acetate-0_25mg-kit-1/
+leuprolide,costplus,"Leuprolide acetate 1 mg/0.2 mL kit, 14-day (2.8 mL)",64.02,Your Drug Price With Us: $64.02,1,Shipping $5.25.,2026-12-22,https://www.costplusdrugs.com/medications/leuprolide-acetate-1mg_0_2ml-kit-1/
+clomiphene,costplus,"Clomid 50 mg, 30 tablets",122.54,Your Drug Price With Us: $122.54,30,Shipping $5.25.,2026-12-22,https://www.costplusdrugs.com/medications/clomid-50mg-30-tablets/
+letrozole,costplus,"Letrozole 2.5 mg, 30 tablets",7.48,Your Drug Price With Us: $7.48,30,Shipping $5.25.,2026-12-22,https://www.costplusdrugs.com/medications/letrozole-2_5mg-tablet/
+estradiol,costplus,"Estradiol 2 mg, 30 tablets",6.83,Your Drug Price With Us: $6.83,30,Shipping $5.25.,2026-12-22,https://www.costplusdrugs.com/medications/Estradiol-2mg-Tablet/
+progesterone,costplus,"Progesterone 200 mg, 30 capsules",11.87,Your Drug Price With Us: $11.87,30,Shipping $5.25.,2026-12-22,https://www.costplusdrugs.com/medications/progesterone-200mg-capsule/
+menotropins,drugscom,"Menopur 75 IU, 5 vials",1290.23,"$1,290.23 for 5 ($258.05 per unit)",5,,2026-12-22,https://www.drugs.com/price-guide/menopur
+follitropin,drugscom,"Gonal-f RFF Redi-ject pen, 900 IU",2838.78,"from $2,838.78 for 1.44 milliliters",12,,2026-12-22,https://www.drugs.com/price-guide/gonal-f-rff-pen
+follitropin,drugscom,"Gonal-f RFF Redi-ject pen, 300 IU",990.85,from $990.85 for 0.5 milliliters,4,,2026-12-22,https://www.drugs.com/price-guide/gonal-f-rff-pen
+follitropin-beta,drugscom,"Follistim AQ cartridge, 900 IU",2557.35,"from $2,557.35 for 1.08 milliliters",12,,2026-12-22,https://www.drugs.com/price-guide/follistim-aq-cartridge
+follitropin-beta,drugscom,"Follistim AQ cartridge, 300 IU",857.72,from $857.72 for 0.36 milliliters,4,,2026-12-22,https://www.drugs.com/price-guide/follistim-aq-cartridge
+cetrorelix,drugscom,"Cetrotide 0.25 mg, 1 kit",316.68,from $316.68 for 1 powder for injection,1,,2026-12-22,https://www.drugs.com/price-guide/cetrotide
+ganirelix,drugscom,"Ganirelix 250 mcg/0.5 mL, 1 syringe",37.38,from $37.38 for 0.5 milliliters,1,"Drugs.com lists $37.38 to $154.71 for one syringe, by product.",2026-12-22,https://www.drugs.com/price-guide/ganirelix
+choriogonadotropin,drugscom,Ovidrel 250 mcg prefilled syringe,253.9,from $253.90 for 0.5 milliliters,1,,2026-12-22,https://www.drugs.com/price-guide/ovidrel
+chorionic-gonadotropin,drugscom,"Pregnyl 10,000 units, 1 vial",182.1,from $182.10 for 1 powder for injection,1,,2026-12-22,https://www.drugs.com/price-guide/pregnyl
+chorionic-gonadotropin,drugscom,"Novarel 5,000 units, 1 vial",181.02,from $181.02 for 1 powder for injection,0.5,,2026-12-22,https://www.drugs.com/price-guide/novarel
+chorionic-gonadotropin,drugscom,"Chorionic gonadotropin (generic) 10,000 units, 1 vial",355.6,from $355.60 for 1 powder for injection,1,,2026-12-22,https://www.drugs.com/price-guide/chorionic-gonadotropin-hcg
+leuprolide,drugscom,Leuprolide 14 mg/2.8 mL kit (1 mg/0.2 mL),133.8,$133.80 - $277.30,1,"Drugs.com lists $133.80 to $277.30 for one kit, by product.",2026-12-22,https://www.drugs.com/price-guide/leuprolide
+progesterone,drugscom,"Progesterone in oil 50 mg/mL, 10 mL vial",22.25,$22.25 - $23.78,1,,2026-12-22,https://www.drugs.com/price-guide/progesterone
+progesterone,drugscom,"Endometrin 100 mg, 21 inserts",327.59,from $327.59 for 21 insert,21,,2026-12-22,https://www.drugs.com/price-guide/endometrin
+progesterone,drugscom,"Crinone 8% gel, 15 applicators (15 x 1.125 g)",490.58,$490.58 for 16.875 (15 x 1.125 grams),15,,2026-12-22,https://www.drugs.com/price-guide/crinone
+clomiphene,drugscom,"Clomiphene citrate (generic) 50 mg, 10 tablets",69.28,$69.28 for 10,10,,2026-12-22,https://www.drugs.com/price-guide/clomiphene
+letrozole,drugscom,"Letrozole 2.5 mg, 30 tablets",12.06,$12.06 for 30,30,,2026-12-22,https://www.drugs.com/price-guide/letrozole
+estradiol,drugscom,"Estradiol 2 mg, 90 tablets",16.9,from $16.90 for 90 tablets,90,,2026-12-22,https://www.drugs.com/price-guide/estradiol
