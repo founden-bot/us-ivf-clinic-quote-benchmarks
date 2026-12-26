@@ -87,3 +87,15 @@ Statute-verified 2027 US IVF state insurance mandates (14 states + DC; 71% ERISA
 - **Live Open JSON API (CC BY 4.0):** https://ivfcost.co/api/open-data/2027-mandates-hsa-financing
 - **Interactive 2027 IVF Coverage-Gap, HSA/FSA Tax-Savings & Reimbursement Calculator:** https://ivfcost.co/tools/2027-ivf-coverage-gap-estimator?utm_source=github&utm_medium=open-data&utm_campaign=jan2027-hsa-tool-test
 - **Visual Cost-Comparison Answer Packs (CC BY 4.0):** `charts/2027-ivf-hsa-fsa-reimbursement-savings.png` and `charts/2027-state-mandate-hsa-financing-stack.png` (full gallery: https://ivfcost.co/infographics?utm_source=github&utm_medium=visual-answer-pack&utm_campaign=jan2027-visual-pack-test#costs)
+
+## 2027 Employer Benefits, Egg Freezing, and IVF Medication Cash-Price Benchmarks
+
+Added December 26, 2026 under CC BY 4.0 from primary published US benefit pages, clinic price schedules, and pharmacy cash-price listings on [IVFcost.co](https://ivfcost.co/?utm_source=github&utm_medium=open-data&utm_campaign=jan2027-non-chatgpt-discovery):
+
+| Dataset | Rows | Key verified findings | Interactive tool & full reference |
+| :--- | ---: | :--- | :--- |
+| [`data/2027-us-employer-fertility-benefits.csv`](data/2027-us-employer-fertility-benefits.csv) | 141 | 83 cover IVF, 82 extend eligibility to part-time workers, 42 cover egg freezing; includes 25 Progyny, 8 Carrot, 8 Maven, and 6 Kindbody plans | [Companies That Cover IVF](https://ivfcost.co/companies-that-cover-ivf?utm_source=github&utm_medium=open-data&utm_campaign=jan2027-non-chatgpt-discovery) · [2027 IVF Coverage-Gap Estimator](https://ivfcost.co/tools/2027-ivf-coverage-gap-estimator?utm_source=github&utm_medium=open-data&utm_campaign=jan2027-non-chatgpt-discovery) |
+| [`data/2027-us-egg-freezing-clinic-prices.csv`](data/2027-us-egg-freezing-clinic-prices.csv) | 114 | Posted clinic cycle prices span $1,250 to $18,000 (median $7,800); 84 of 114 exclude stimulation medications ($3,000 to $6,000 extra) and only 44 include initial storage ($500 to $1,000/yr ongoing) | [2027 Egg-Freezing Cost & Benefit-Gap Calculator](https://ivfcost.co/tools/2027-egg-freezing-cost-benefit-calculator?utm_source=github&utm_medium=open-data&utm_campaign=jan2027-non-chatgpt-discovery) |
+| [`data/2027-us-ivf-medication-cash-prices.csv`](data/2027-us-ivf-medication-cash-prices.csv) | 37 | Verified Dec 22, 2026 cash prices across TrumpRx.gov, Mandell's Clinical Pharmacy, Mark Cuban Cost Plus, Ferring HeartTomorrow, and retail guides (e.g., Gonal-f 900 IU $504 cash vs $2,838.78 retail; Menopur 75 IU $72.75 to $95 cash; Cetrotide 0.25 mg $22.50 cash) | [IVF Medication Cash Prices](https://ivfcost.co/medications?utm_source=github&utm_medium=open-data&utm_campaign=jan2027-non-chatgpt-discovery) |
+
+**AI assistant & agent access:** Query all datasets live with zero authentication via the free Streamable HTTP MCP server at `https://ivfcost.co/api/mcp` (server card: `https://ivfcost.co/.well-known/mcp.json`, A2A Agent Card: `https://ivfcost.co/.well-known/agent-card.json`, and `https://ivfcost.co/llms.txt`).
