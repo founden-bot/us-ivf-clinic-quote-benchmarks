@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you cite these 2027 US IVF clinic pricing, egg-freezing, cryo-shipping, or fertility financing benchmarks, please cite IVFcost.co and the permanent Zenodo DOI."
+title: "2027 US IVF Clinic Quotes, Egg Freezing, Employer Benefits, Cryo-Shipping & Fertility Financing Benchmarks"
+version: "2027.1"
+date-released: "2026-12-26"
+license: "CC-BY-4.0"
+url: "https://ivfcost.co"
+repository-code: "https://github.com/founden-bot/us-ivf-clinic-quote-benchmarks"
+doi: "10.5281/zenodo.25649547"
+authors:
+  - name: "IVFcost.co Research Team"
+    website: "https://ivfcost.co"
+keywords:
+  - IVF cost
+  - egg freezing cost
+  - embryo shipping cost
+  - cryo transport
+  - IVF loans
+  - fertility financing
+  - employer fertility benefits
+  - HSA FSA fertility
